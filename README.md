@@ -15,9 +15,11 @@ This is a **GitHub Template Repository** designed for educational purposes. Stud
 ## Assignment Instructions
 
 ### Task
+
 Implement the `hello_world()` function in `hello_world.py` that returns the string `"Hello World"`.
 
 ### Requirements
+
 1. The function must return a string (not print it)
 2. The returned string must be exactly `"Hello World"` (case-sensitive)
 3. The string cannot be empty
@@ -29,6 +31,7 @@ Implement the `hello_world()` function in `hello_world.py` that returns the stri
 3. Make sure your function returns `"Hello World"`
 
 Example:
+
 ```python
 def hello_world():
     return "Hello World"
@@ -51,12 +54,14 @@ python -m unittest test_hello_world.py -v
 ### Test Report
 
 The test file provides:
+
 - ✓/✗ indicators for each test
 - Detailed error messages if tests fail
 - A comprehensive score out of 10
 - Performance feedback
 
 ### Scoring Breakdown
+
 - **10/10** - All tests passed (Perfect implementation)
 - **6.7/10** - 2 out of 3 tests passed
 - **3.3/10** - 1 out of 3 tests passed
@@ -109,6 +114,7 @@ FINAL SCORE: 10.0/10
 ## Troubleshooting
 
 If your tests fail, check:
+
 - Did you return a string? (not print it)
 - Is the string exactly `"Hello World"` with correct capitalization?
 - Did you remove the `pass` statement?
