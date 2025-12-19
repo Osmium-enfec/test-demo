@@ -124,6 +124,10 @@ If your tests fail, check:
 
 If you have questions about the assignment, ask your instructor!
 
+## Development
+
+This project is actively being developed. Check the `develop` branch for the latest features and improvements.
+
 ---
 
 Happy coding! 🚀
