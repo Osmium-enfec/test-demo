@@ -28,8 +28,6 @@ def pytest_runtest_protocol(item, nextitem):
     to_remove = [m for m in list(sys.modules.keys()) if 'solution' in m]
     for m in to_remove:
         del sys.modules[m]
-    
+
     # Run the test
     return None
-
-

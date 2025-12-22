@@ -25,7 +25,7 @@ jobs:
       - name: Run Episode 01 Assessment 01 tests
         run: |
           pytest episodes/Episode01/Assessment01/ -v --tb=short
-          
+
       - name: Generate Episode 01 Assessment 01 Report
         if: always()
         run: |
@@ -34,7 +34,7 @@ jobs:
       - name: Run Episode 01 Assessment 02 tests
         run: |
           pytest episodes/Episode01/Assessment02/ -v --tb=short
-          
+
       - name: Generate Episode 01 Assessment 02 Report
         if: always()
         run: |
