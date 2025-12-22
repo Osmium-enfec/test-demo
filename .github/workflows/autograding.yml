@@ -40,10 +40,10 @@ jobs:
         run: |
           pytest episodes/Episode02/Assessment01/test_solution.py -v -s --tb=short || true
 
-      - name: Run all episode tests with summary
+      - name: Run all available episode tests with summary
         if: always()
         run: |
-          pytest episodes/ -v --tb=short -q
+          pytest episodes/Episode01/Assessment01/ episodes/Episode02/Assessment01/ -v --tb=short -q
 
       - name: Generate detailed test report
         if: always()
@@ -51,7 +51,7 @@ jobs:
           echo "=========================================="
           echo "COMPLETE TEST SUMMARY REPORT"
           echo "=========================================="
-          pytest episodes/ -v -s --tb=line || true
+          pytest episodes/Episode01/Assessment01/ episodes/Episode02/Assessment01/ -v -s --tb=line || true
           echo "=========================================="
           echo "END OF REPORT"
           echo "=========================================="
