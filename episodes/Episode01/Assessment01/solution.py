@@ -9,10 +9,7 @@ Instructions:
 
 
 def hello_world():
-    """
-    Return the string "Hello World"
-    """
-    pass
+   return "Hello World!"
 
 
 if __name__ == "__main__":
