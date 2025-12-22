@@ -3,7 +3,7 @@ Unit tests for hello_world.py using pytest
 """
 
 import pytest
-from hello_world import hello_world
+from solution import hello_world
 
 
 def test_hello_world_returns_string():

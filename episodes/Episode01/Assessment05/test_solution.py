@@ -1,0 +1,10 @@
+# Test file for Episode 01 - Assessment 05
+import pytest
+from solution import solution
+
+
+def test_solution():
+    """Test the solution function"""
+    result = solution()
+    # Add your test assertions here
+    assert result is not None
