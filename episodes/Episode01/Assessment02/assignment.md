@@ -1,24 +1,27 @@
-# Episode 01 - Assessment 02
+# Episode 01 - Assessment 02: Add Two Numbers
 
 ## Assignment Title
 
-[Assignment Description Goes Here]
+Add Two Numbers Function
 
 ## Objective
 
-[Learning objectives for this assessment]
+Write a Python function that adds two numbers and returns the result.
 
 ## Requirements
 
-- Requirement 1
-- Requirement 2
-- Requirement 3
+- Create a function named `add_numbers`
+- Function accepts two parameters: `a` and `b`
+- Function returns the sum of `a` and `b`
+- Must work with integers and floats
+- Should handle edge cases (zero, negative numbers)
 
 ## Instructions
 
-1. Step 1
-2. Step 2
-3. Step 3
+1. Open `solution.py`
+2. Implement the `add_numbers(a, b)` function
+3. The function should return the sum of the two parameters
+4. Test your solution by running: `pytest test_solution.py -v`
 
 ## Hints
 
