@@ -24,26 +24,35 @@ jobs:
 
       - name: Run Episode 01 Assessment 01 tests
         run: |
-          pytest episodes/Episode01/Assessment01/test_solution.py -v --tb=short
-
+          pytest episodes/Episode01/Assessment01/ -v --tb=short
+          
       - name: Generate Episode 01 Assessment 01 Report
         if: always()
         run: |
-          pytest episodes/Episode01/Assessment01/test_solution.py -v -s --tb=short || true
+          pytest episodes/Episode01/Assessment01/ -v -s --tb=short || true
+
+      - name: Run Episode 01 Assessment 02 tests
+        run: |
+          pytest episodes/Episode01/Assessment02/ -v --tb=short
+          
+      - name: Generate Episode 01 Assessment 02 Report
+        if: always()
+        run: |
+          pytest episodes/Episode01/Assessment02/ -v -s --tb=short || true
 
       - name: Run Episode 02 Assessment 01 tests
         run: |
-          pytest episodes/Episode02/Assessment01/test_solution.py -v --tb=short
+          pytest episodes/Episode02/Assessment01/ -v --tb=short
 
       - name: Generate Episode 02 Assessment 01 Report
         if: always()
         run: |
-          pytest episodes/Episode02/Assessment01/test_solution.py -v -s --tb=short || true
+          pytest episodes/Episode02/Assessment01/ -v -s --tb=short || true
 
       - name: Run all available episode tests with summary
         if: always()
         run: |
-          pytest episodes/Episode01/Assessment01/ episodes/Episode02/Assessment01/ -v --tb=short -q
+          pytest episodes/Episode01/Assessment01/ episodes/Episode01/Assessment02/ episodes/Episode02/Assessment01/ -v --tb=short -q
 
       - name: Generate detailed test report
         if: always()
@@ -51,7 +60,7 @@ jobs:
           echo "=========================================="
           echo "COMPLETE TEST SUMMARY REPORT"
           echo "=========================================="
-          pytest episodes/Episode01/Assessment01/ episodes/Episode02/Assessment01/ -v -s --tb=line || true
+          pytest episodes/Episode01/Assessment01/ episodes/Episode01/Assessment02/ episodes/Episode02/Assessment01/ -v -s --tb=line || true
           echo "=========================================="
           echo "END OF REPORT"
           echo "=========================================="
